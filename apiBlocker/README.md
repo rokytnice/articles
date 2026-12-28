@@ -73,4 +73,4 @@ Wer früh ein Walking Skeleton baut, Datenbedarfe von den Downstream-Schnittstel
 - [Walking Skeleton (Cockburn)](https://alistair.cockburn.us/walking-skeleton)
 
 LinkedIn-Post: https://www.linkedin.com/feed/update/urn:li:activity:7543179315706929152/
-Publikationen auf der Website: https://andrerochlitz.wordpress.com/publikationen/
+Publikationen auf der Website: https://rochlitz.consulting/publikationen/

@@ -21,4 +21,4 @@ Regeln, Skills und Agenten unterscheiden sich nicht (nur) in der Komplexität, s
 
 Nicht die Länge entscheidet, sondern Kontext, Wiederverwendbarkeit, Eigenständigkeit und Ausführungsmodell.
 
-Website-Version: https://andrerochlitz.wordpress.com/
+Website-Version: https://rochlitz.consulting/
