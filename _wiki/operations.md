@@ -6,3 +6,8 @@ _Zuletzt aktualisiert: 2026-12-28_
 - Jeder Artikel erscheint zusätzlich auf andrerochlitz.wordpress.com (darf direkt veröffentlicht werden, ohne Abonnenten-Mail) und als LinkedIn-Entwurf. LinkedIn postet André selbst.
 - Die Website-Beiträge verlinken am Ende auf den GitHub-Ordner und das LinkedIn-Profil; der LinkedIn-Text verlinkt auf Website und GitHub.
 - Entwürfe der LinkedIn-Texte: `~/projects/freelance/_bot_outputs/YYYY-MM/`.
+
+## Verlinkung hin und zurück (André, 2026-12-28)
+- LinkedIn-Post → Website-Beitrag und GitHub-Ordner; Website-Beitrag → LinkedIn-Post (Permalink `linkedin.com/feed/update/urn:li:activity:<id>/`), GitHub und Seite Publikationen; GitHub-README → LinkedIn-Post und Publikationen.
+- Seite Publikationen (WordPress-Seite 398) ist statisches HTML: pro Artikel eine Karte im Abschnitt „Aktuelle Artikel" ergänzen (`wpcom-page-sections-insert`).
+- Jeder Website-Beitrag braucht ein Titelbild, denn LinkedIn zeigt es als Linkvorschau.

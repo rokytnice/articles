@@ -44,4 +44,5 @@ Availability + Partition Tolerance, strikte Consistency wird geopfert. Vertreter
 
 Es geht nicht um „besser“ oder „schlechter“, sondern um eine Architekturfrage: Darf das System im Fehlerfall kurz die Kasse schließen, damit jede Zahl stimmt (CP)? Oder muss der Shop offen bleiben, auch wenn der Abgleich im Hintergrund ein paar Sekunden braucht (AP)?
 
-Website: https://andrerochlitz.wordpress.com/
+LinkedIn-Post: https://www.linkedin.com/feed/update/urn:li:activity:7543179151000629248/
+Publikationen auf der Website: https://andrerochlitz.wordpress.com/publikationen/

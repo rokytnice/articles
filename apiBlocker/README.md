@@ -72,4 +72,5 @@ Wer früh ein Walking Skeleton baut, Datenbedarfe von den Downstream-Schnittstel
 - [Branch by Abstraction (Fowler)](https://martinfowler.com/bliki/BranchByAbstraction.html)
 - [Walking Skeleton (Cockburn)](https://alistair.cockburn.us/walking-skeleton)
 
-Website: https://andrerochlitz.wordpress.com/
+LinkedIn-Post: https://www.linkedin.com/feed/update/urn:li:activity:7543179315706929152/
+Publikationen auf der Website: https://andrerochlitz.wordpress.com/publikationen/
