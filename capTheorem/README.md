@@ -1,4 +1,4 @@
-# Das CAP-Theorem: Erst die drei Shop-Situationen, dann die Technik
+# Das CAP-Theorem für jedermann: Von drei Shop-Situationen zur Datenbank-Architektur
 
 Warum keine verteilte Datenbank alles kann: Consistency, Availability und Partition Tolerance, die drei Technologieklassen CA, CP und AP und ihre typischen Produkte.
 

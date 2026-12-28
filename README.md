@@ -8,4 +8,4 @@ Artikel, Grafiken und Werkzeuge rund um professionelle Softwareentwicklung mit K
 | [kiWirtschaftlichkeit](kiWirtschaftlichkeit/) | Rechnet sich die eigene KI für 50 Entwickler? Kosten, Break-Even, Produktivität und Souveränität beim Selbsthosten von Open-Weight-Modellen auf 8× H100 – Artikel und Infografik (DE) · [Deutsch](kiWirtschaftlichkeit/README.md) |
 | [apiBlocker](apiBlocker/) | Wie agile Teams trotz blockierter Upstream-APIs produktiv liefern – Leitfaden für Microservice-Architekturen (DE) · [Deutsch](apiBlocker/README.md) |
 | [agentenArchitektur](agentenArchitektur/) | Regeln, Skills oder Agenten? Die vier Eigenschaften im Vergleich – Artikel und Infografik (DE) · [Deutsch](agentenArchitektur/README.md) |
-| [capTheorem](capTheorem/) | Das CAP-Theorem: drei Shop-Situationen, dann die Technik. CA-, CP- und AP-Systeme mit Produkten und Infografik (DE) · [Deutsch](capTheorem/README.md) |
+| [capTheorem](capTheorem/) | Das CAP-Theorem für jedermann: Von drei Shop-Situationen zur Datenbank-Architektur. CA-, CP- und AP-Systeme mit Produkten und Infografik (DE) · [Deutsch](capTheorem/README.md) |
